@@ -40,9 +40,9 @@ function Main
 					# Get the column name from the header row (first row of the table)
 					# $table.HeaderRowRange.Cells.Item(1, $columnIndex + 1) accesses the column header.
 					# .Value2 is the actual value of the header.
-					$columnName = $table.HeaderRowRange.Cells.Item(1, $columnIndex + 1).Value2
+					$columnName = $table.HeaderRowRange.Cells.Item(1, $columnIndex + 1).Value
 					# Store the cell's value in the hashtable, using the column name as the key
-					$rowData[$columnName] = $cell.Value2
+					$rowData[$columnName] = $cell.Value
 					# Increment the column index to keep track of the next column
 					$columnIndex++
 					
